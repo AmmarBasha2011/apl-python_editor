@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة python_editor لـ APL.
 
-مكتبة editor للغة APL.
+مكتبة python_editor — مكتبة editor للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية editor، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -173,7 +173,7 @@ IMPORT_CHECK = r"(?<![\w.])(?:editor)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 PYTHON_EDITOR_HELP = [
-    "# python_editor - مكتبة editor للغة APL",
+    "# python_editor - مكتبة python_editor — مكتبة editor للغة APL للغة APL",
 ]
 
 _PYTHON_EDITOR_TOKEN = re.compile(
