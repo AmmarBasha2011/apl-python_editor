@@ -1,20 +1,20 @@
 {
-  "name": "python_editor",
-  "package": "python-editor",
-  "version": "1.0.0",
-  "title": "مكتبة python_editor — مكتبة editor للغة APL للغة APL",
-  "description": "مكتبة editor للغة APL. كلمات عربية للغة APL تلف حزمة editor.",
-  "entry": "python_editor_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-editor"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_editor"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_editor"
+ "name": "python_editor",
+ "package": "python-editor",
+ "version": "1.0.0",
+ "title": "مكتبة python_editor للغة APL",
+ "description": "مكتبة editor للغة APL. كلمات عربية للغة APL تلف حزمة editor.",
+ "entry": "python_editor_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-editor"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_editor"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_editor"
 }
